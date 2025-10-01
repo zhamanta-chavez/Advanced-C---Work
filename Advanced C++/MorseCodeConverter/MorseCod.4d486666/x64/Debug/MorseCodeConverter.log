@@ -1,0 +1,5 @@
+﻿  MorseCodeConverter.cpp
+C:\Users\zhama\MyDocuments\Advanced C++\MorseCodeConverter\MorseCodeConverter.cpp(14,45): warning C4838: conversion from 'int' to 'char' requires a narrowing conversion
+C:\Users\zhama\MyDocuments\Advanced C++\MorseCodeConverter\MorseCodeConverter.cpp(14,45): warning C4305: 'initializing': truncation from 'int' to 'char'
+C:\Users\zhama\MyDocuments\Advanced C++\MorseCodeConverter\MorseCodeConverter.cpp(14,45): warning C4309: 'initializing': truncation of constant value
+  MorseCodeConverter.vcxproj -> C:\Users\zhama\MyDocuments\Advanced C++\MorseCodeConverter\x64\Debug\MorseCodeConverter.exe

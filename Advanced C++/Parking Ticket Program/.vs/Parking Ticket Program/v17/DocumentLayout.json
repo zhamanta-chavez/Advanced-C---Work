@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkingTicket.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:ParkingTicket.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkingTicket.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:ParkingTicket.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\PoliceOfficer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:PoliceOfficer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\PoliceOfficer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:PoliceOfficer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkedCar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:ParkedCar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkedCar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:ParkedCar.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\Parking Ticket Program.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{118C440F-3569-40F9-8B9F-B6591931B67E}|Parking Ticket Program.vcxproj|solutionrelative:Parking Ticket Program.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ParkingTicket.cpp",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkingTicket.cpp",
+              "RelativeDocumentMoniker": "ParkingTicket.cpp",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkingTicket.cpp",
+              "RelativeToolTip": "ParkingTicket.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-12T22:27:06.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Parking Ticket Program.cpp",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\Parking Ticket Program.cpp",
+              "RelativeDocumentMoniker": "Parking Ticket Program.cpp",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\Parking Ticket Program.cpp",
+              "RelativeToolTip": "Parking Ticket Program.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-12T22:08:44.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParkedCar.h",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkedCar.h",
+              "RelativeDocumentMoniker": "ParkedCar.h",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkedCar.h",
+              "RelativeToolTip": "ParkedCar.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-12T22:15:06.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ParkedCar.cpp",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkedCar.cpp",
+              "RelativeDocumentMoniker": "ParkedCar.cpp",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkedCar.cpp",
+              "RelativeToolTip": "ParkedCar.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-12T22:31:04.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PoliceOfficer.h",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\PoliceOfficer.h",
+              "RelativeDocumentMoniker": "PoliceOfficer.h",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\PoliceOfficer.h",
+              "RelativeToolTip": "PoliceOfficer.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-12T22:15:48.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PoliceOfficer.cpp",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\PoliceOfficer.cpp",
+              "RelativeDocumentMoniker": "PoliceOfficer.cpp",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\PoliceOfficer.cpp",
+              "RelativeToolTip": "PoliceOfficer.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-12T22:29:20.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParkingTicket.h",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkingTicket.h",
+              "RelativeDocumentMoniker": "ParkingTicket.h",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Parking Ticket Program\\ParkingTicket.h",
+              "RelativeToolTip": "ParkingTicket.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-12T22:16:34.035Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Simple Vector Modification\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F16E1DE5-7478-4024-BEB1-D598AD69F27B}|Simple Vector Modification.vcxproj|C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Simple Vector Modification\\SimpleVector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F16E1DE5-7478-4024-BEB1-D598AD69F27B}|Simple Vector Modification.vcxproj|solutionrelative:SimpleVector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SimpleVector.cpp",
+              "DocumentMoniker": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Simple Vector Modification\\SimpleVector.cpp",
+              "RelativeDocumentMoniker": "SimpleVector.cpp",
+              "ToolTip": "C:\\Users\\zhama\\MyDocuments\\Advanced C\u002B\u002B\\Simple Vector Modification\\SimpleVector.cpp",
+              "RelativeToolTip": "SimpleVector.cpp",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACAAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-31T13:52:58.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿  SimpleVector.cpp
+C:\Users\zhama\MyDocuments\Advanced C++\Simple Vector Modification\SimpleVector.cpp(44,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Simple Vector Modification.vcxproj -> C:\Users\zhama\MyDocuments\Advanced C++\Simple Vector Modification\x64\Debug\Simple Vector Modification.exe

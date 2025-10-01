@@ -1,0 +1,10 @@
+﻿  LeafCounter.cpp
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\Employee.h(28,14): error C2548: 'EmployeeInfo::EmployeeInfo': missing default argument for parameter 2
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(13,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(15,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(17,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(19,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(21,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(23,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(25,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
+C:\Users\zhama\MyDocuments\Advanced C++\LeafCounter\LeafCounter.cpp(27,19): error C2665: 'EmployeeInfo::EmployeeInfo': no overloaded function could convert all the argument types
